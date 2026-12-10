@@ -4,8 +4,14 @@
   </head>
   <body>
     Enter your name: <input type="text" id="fname">
+	  <input type="text" id="fname" onblur="convertToUppercase()">
+
 	
 	<script type="text/javascript" src="./script.js">
+		function convertToUppercase() {
+            let input = document.getElementById("fname");
+            input.value = input.value.toUpperCase();
+        }
 	</script>
   </body>
 </html>
